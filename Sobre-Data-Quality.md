@@ -8,7 +8,7 @@ Para a geração de um relatório de qualidade de dados foi utilizada a bibliote
 `pip install great_expectations`
 
 #  Importação e leitura da base olist_customers_dataset.csv
-`import great_expectations as gx'
+`import great_expectations as gx
 import pandas as pd
 
 df = pd.read_csv(
