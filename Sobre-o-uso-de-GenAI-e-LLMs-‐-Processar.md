@@ -1,0 +1,2 @@
+A intenção desse entregue é demonstrar que houve uma tentativa de resolução do desafio usando uma alternativa diferente do que foi apresentada na descrição do Item em questão. Dessa forma fica registrado que utilizou-se a biblioteca "pandasai" com o módulo "SmartDataframe" e como IA tive como opção Chat Gloq.
+A principio obtive êxito com a criação de prompts mas por alguma falha técnica não detectada, a interação com os dados não foi possível. Para saber mais detalhes da aplicação, deixei salvo no repositório como "Gloq + Pandasai.ipynb".
