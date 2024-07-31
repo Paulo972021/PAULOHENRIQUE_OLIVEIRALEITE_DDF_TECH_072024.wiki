@@ -67,7 +67,12 @@ Concluído
 - *Criação de um Data App com Streamlit (05/08/2024)
 
 **A Fazer:**
-
+- *Busca por novas soluções usando GenAI e LLMs 
+- *Aquisição de budget para uso da API OpenAi 
+- *Modelagem dos dados tratados com duas visões finais
+- *Criação de um dashboard para visualização de dados 
+- *Criação de Pipelines
+- *Criação de um Data App com Streamlit
 
 **Em Andamento:**
 
